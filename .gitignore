@@ -30,6 +30,10 @@ results/*
 !results/spray_masks/
 results/figures/*
 results/metrics/*
+!results/metrics/plan20_original_loop_v1/
+results/metrics/plan20_original_loop_v1/*
+!results/metrics/plan20_original_loop_v1/comparison.csv
+!results/metrics/plan20_original_loop_v1/E[123]_training_log.csv
 results/predictions/*
 results/spray_masks/*
 !results/**/.gitkeep

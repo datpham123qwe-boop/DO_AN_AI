@@ -184,6 +184,23 @@ Lưu submission ID và checkpoint SHA-256 để đối chiếu kết quả.
 
 ## Phân tích kết quả
 
+Kết quả `plan20_original_loop_v1` trên đủ 772 ảnh validation được lưu trong
+[bảng so sánh E1–E3](results/metrics/plan20_original_loop_v1/comparison.csv).
+Các chỉ số trong CSV là tỉ lệ từ 0 đến 1. Nguồn là
+[notebook phân tích Kaggle](https://www.kaggle.com/code/qbisme/result-analysis-e1-e2-e3)
+và các notebook đánh giá [E1](https://www.kaggle.com/code/qbisme/evaluate-e1),
+[E2](https://www.kaggle.com/code/qbisme/evaluate-e2),
+[E3](https://www.kaggle.com/code/qbisme/evaluate-e3).
+
+| Thí nghiệm | Log 20 epoch | Nguồn trên Kaggle |
+|---|---|---|
+| E1 · DeepLabV3+ / CE | [E1_training_log.csv](results/metrics/plan20_original_loop_v1/E1_training_log.csv) | [Train E1](https://www.kaggle.com/code/qbisme/train-e1) |
+| E2 · SegFormer-B0 / CE | [E2_training_log.csv](results/metrics/plan20_original_loop_v1/E2_training_log.csv) | [Train E2](https://www.kaggle.com/code/qbisme/train-e2) |
+| E3 · SegFormer-B0 / WCE | [E3_training_log.csv](results/metrics/plan20_original_loop_v1/E3_training_log.csv) | [Train E3](https://www.kaggle.com/code/qbisme/train-e3) |
+
+Các log CSV ghi lại loss hiển thị trong notebook Kaggle với 5 chữ số thập phân.
+Mỗi log gồm 20 epoch của lần train chính và dùng được trong `TRAIN_LOGS` bên dưới.
+
 [result_analysis.ipynb](notebooks/result_analysis.ipynb) chạy trên CPU.
 `RESULT_DIRS` trỏ tới thư mục chứa trực tiếp `metrics.json` của từng thí nghiệm.
 Ví dụ ZIP giải nén thành `evaluation_E1/E1/metrics.json` thì chọn `evaluation_E1/E1`.
